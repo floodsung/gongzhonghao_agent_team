@@ -1,3 +1,5 @@
+
+
 # 公众号多智能体系统 / WeChat Official Account Multi-Agent System
 
 [中文](#中文) | [English](#english)
@@ -121,7 +123,7 @@ daily_*.py (Python 调度)
 
 #### MCP 配置指南
 
-系统依赖 3 个 MCP 服务，需要在每个公众号目录的 `.mcp.json` 中配置。
+系统依赖 `wenyan-mcp` 和 Playwright MCP，需要在每个公众号目录的 `.mcp.json` 中配置；`arxiv-mcp-server` 为可选服务，仅部分公众号使用。
 
 **1. wenyan-mcp（微信公众号发布 — 必需）**
 
